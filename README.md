@@ -23,11 +23,11 @@
 
 ### 🔧 Tech Stack
 
-**Languages:** JavaScript, TypeScript, Java, Python, PHP  
-**Frontend:** React, Next.js, Angular, Tailwind CSS  
-**Backend:** Node.js, Express, Spring Boot, Laravel, FastAPI  
-**Databases:** PostgreSQL, MongoDB, MySQL, ClickHouse, Firebase  
-**Tools & DevOps:** Docker, Kafka, Git, Linux, Playwright, Figma
+- **Languages:** JavaScript, TypeScript, Java, Python, PHP  
+- **Frontend:** React, Next.js, Angular, Tailwind CSS  
+- **Backend:** Node.js, Express, Spring Boot, Laravel, FastAPI  
+- **Databases:** PostgreSQL, MongoDB, MySQL, ClickHouse, Firebase  
+- **Tools & DevOps:** Docker, Kafka, Git, Linux, Playwright, Figma
 
 ---
 
