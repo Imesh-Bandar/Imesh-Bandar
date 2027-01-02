@@ -13,7 +13,6 @@
 ### 👨‍💻 About Me
 
 - 🔹 Trainee Software Engineer at **Synergy Information Systems**, working on **network traffic monitoring**
-- 🔹 Founder of **[Memorywave.lk](https://www.memorywave.lk)**, a soundwave frame and QR audio gift brand
 - 🔹 4th-year **BSc (Hons) IT** undergraduate at **SLIIT**
 - 🔹 Freelance full stack developer, building web apps from **database to user interface**
 - 🔹 Currently learning **Java, Laravel & Microservices**
